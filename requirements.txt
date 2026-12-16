@@ -1,0 +1,16 @@
+numpy
+scipy
+torch
+torchvision
+torch-scatter
+opencv-python
+open3d
+PyYAML
+tqdm
+plyfile
+scikit-image
+einops
+jaxtyping
+matplotlib
+ninja
+# Install the pinned tiny-cuda-nn version using the commands in README.md.

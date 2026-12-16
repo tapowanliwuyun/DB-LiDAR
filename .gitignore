@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Local datasets and generated results.
+data/
+datasets/
+outputs/
+output/
+checkpoints/
+logs/
+wandb/
+tensorboard/
+
+# Build products from CUDA extensions.
+build/
+dist/
+*.egg-info/
+submodules/**/build/
+submodules/**/*.egg-info/
+extern/**/build/
+extern/**/tmp/
+
+# Local scratch and visualisation files.
+*.ply
+*.pcd
+*.npz
+*.npy
+*.mp4
+*.png
+*.jpg
+*.jpeg
+!fig/overview.png
